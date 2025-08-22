@@ -1,0 +1,25 @@
+{
+  "name": "neo-design-patterns-hw-10",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/main.ts",
+    "scripts": {
+        "start": "ts-node src/main.ts"
+    },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KL-ML/neo-design-patterns-hw-10.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KL-ML/neo-design-patterns-hw-10/issues"
+  },
+  "homepage": "https://github.com/KL-ML/neo-design-patterns-hw-10#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
